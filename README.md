@@ -7,7 +7,7 @@ I build practical software across low-level and applied domains, with a focus on
 - Based in India
 - Open to internships, entry-level software engineering roles, and collaborative projects
 - Email: [ns708090100@gmail.com](mailto:ns708090100@gmail.com)
-- Portfolio: [nitish portfolio](https://portfolio-zeta-two-kogy43xx9z.vercel.app)
+- Portfolio: [https://monkfromthehills.qzz.io/](https://monkfromthehills.qzz.io/)
 
 ## Featured Projects
 
@@ -27,7 +27,7 @@ A C++ static analysis tool that scans source code for TODO, BUG, FIXME, NOTE, an
 A responsive personal portfolio for presenting projects, technical experience, and contact information.
 
 **Stack:** Next.js, TypeScript, Tailwind CSS  
-**Website:** [portfolio-zeta-two-kogy43xx9z.vercel.app](https://portfolio-zeta-two-kogy43xx9z.vercel.app)
+**Website:** [https://monkfromthehills.qzz.io/](https://monkfromthehills.qzz.io/)
 
 ## Technical Skills
 
@@ -36,6 +36,21 @@ A responsive personal portfolio for presenting projects, technical experience, a
 **Web:** JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS  
 **Data and tools:** Git, GitHub, MongoDB, Supabase, Lua, Make
 
+## GitHub Contributions
+
+<p>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=monkonthehill&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="Nitish's GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=monkonthehill&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Nitish's most-used languages" />
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=monkonthehill&theme=tokyonight&hide_border=true" alt="Nitish's GitHub contribution streak" />
+</p>
+
+<p>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=monkonthehill&theme=tokyo-night&hide_border=true&area=true" alt="Nitish's GitHub contribution graph" />
+</p>
+
 ## Learning and Practice
 
 I maintain a public [C++ DSA repository](https://github.com/monkonthehill/DSA_Cpp) to document algorithm implementations, problem-solving patterns, and continued practice. I am also improving my knowledge of software design, debugging, testing, and system-level programming.
@@ -43,5 +58,6 @@ I maintain a public [C++ DSA repository](https://github.com/monkonthehill/DSA_Cp
 ## Connect
 
 - [GitHub](https://github.com/monkonthehill)
+- [Portfolio](https://monkfromthehills.qzz.io/)
 - [X](https://x.com/thelearnerloop)
 - [Email](mailto:ns708090100@gmail.com)
