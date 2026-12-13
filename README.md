@@ -1,34 +1,47 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Nitish
-=====================================================================================================================================
+# Nitish
 
-C++ developer , web dev , network programming
----------------------------------------------
+**Computer Science Engineering student | C++ and systems programming | Network and full-stack development**
 
-Computer Science Engineering student focused on building strong fundamentals in C++, Data Structures & Algorithms, and system-level programming. I enjoy understanding how things work at a deeper level, from memory management and networking concepts to efficient algorithm design.
+I build practical software across low-level and applied domains, with a focus on C++, Linux, networking, and machine learning. My work emphasizes strong fundamentals, understandable architecture, and measurable problem-solving.
 
-I regularly build C++ mini projects\*\* to strengthen problem-solving skills and translate theory into practical code. Alongside this, I work on \*\*full-stack web applications using technologies like React.
+- Based in India
+- Open to internships, entry-level software engineering roles, and collaborative projects
+- Email: [ns708090100@gmail.com](mailto:ns708090100@gmail.com)
+- Portfolio: [nitish portfolio](https://portfolio-zeta-two-kogy43xx9z.vercel.app)
 
-I believe in learning by building, improving consistently, and focusing on strong fundamentals to become a capable software engineer.
+## Featured Projects
 
-* 🌍  I'm based in INDIA
-* ✉️  You can contact me at [ns708090100@gmail.com](mailto:ns708090100@gmail.com)
-* 🧠  I'm currently learning Web Dev , C++ and network developing
-* 👥  I'm looking to collaborate on Github and instagram @monk\_from\_the\_hills
+### [NetSentinel](https://github.com/monkonthehill/NetSenital)
+A real-time network intrusion detection system combining C++ packet capture, flow analysis, machine learning, and a live web dashboard.
 
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" alt="C++" title="C++" width="36" height="36" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" alt="C" title="C" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://lua.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/lua-colored.svg" alt="Lua" title="Lua" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/gnubash-colored.svg" alt="GNU Bash" title="GNU Bash" width="36" height="36" /></a><a href="https://www.vim.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vim-colored.svg" alt="Vim" title="Vim" width="36" height="36" /></a><a href="https://neovim.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/neovim-colored.svg" alt="Neovim" title="Neovim" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a><a href="https://supabase.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" alt="Supabase" title="Supabase" width="36" height="36" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" alt="MongoDB" title="MongoDB" width="36" height="36" /></a><a href="https://store.arduino.cc/?gclid=Cj0KCQjw2eilBhCCARIsAG0Pf8uueBifykWcsSS4LPESeGQfxGVKJYnzV7bz471XfknQJy_1VINVWM8aAkLtEALw_wcB" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/arduino-colored.svg" alt="Arduino" title="Arduino" width="36" height="36" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" alt="Linux" title="Linux" width="36" height="36" /></a><a href="https://apple.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/macos-colored-dark.svg" alt="MacOS" title="MacOS" width="36" height="36" /></a>
-</p>
+**Stack:** C++17, libpcap/PcapPlusPlus, Python, FastAPI, WebSockets, XGBoost  
+**Focus:** packet processing, multithreading, flow features, live threat telemetry
 
-### Socials
+### [DocTrack](https://github.com/monkonthehill/doctrack)
+A C++ static analysis tool that scans source code for TODO, BUG, FIXME, NOTE, and similar annotations and generates structured Markdown and HTML reports.
 
-<p align="left"> <a href="https://www.github.com/monkonthehill" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.x.com/thelearnerloop" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" alt="Twitter" title="Twitter" /> </picture> </a></p>
-<a href="https://www.x.com/thelearnerloop" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/twitter/follow/thelearnerloop?logo=twitter&style=for-the-badge&color=0891b2&labelColor=1c1917"
-/></a>
+**Stack:** C++17, filesystem traversal, Markdown, Pandoc  
+**Focus:** developer tooling, parser-like traversal, report generation
 
+### [Portfolio](https://github.com/monkonthehill/portfolio)
+A responsive personal portfolio for presenting projects, technical experience, and contact information.
 
+**Stack:** Next.js, TypeScript, Tailwind CSS  
+**Website:** [portfolio-zeta-two-kogy43xx9z.vercel.app](https://portfolio-zeta-two-kogy43xx9z.vercel.app)
 
-<b>My GitHub Stats</b>
+## Technical Skills
 
-<a href="http://www.github.com/monkonthehill"><img src="https://github-readme-streak-stats.herokuapp.com/?user=monkonthehill&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+**Core:** C++, C, Data Structures and Algorithms, Python  
+**Systems and networking:** Linux, Bash, libpcap/PcapPlusPlus, socket programming  
+**Web:** JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS  
+**Data and tools:** Git, GitHub, MongoDB, Supabase, Lua, Make
 
+## Learning and Practice
+
+I maintain a public [C++ DSA repository](https://github.com/monkonthehill/DSA_Cpp) to document algorithm implementations, problem-solving patterns, and continued practice. I am also improving my knowledge of software design, debugging, testing, and system-level programming.
+
+## Connect
+
+- [GitHub](https://github.com/monkonthehill)
+- [LinkedIn](https://www.linkedin.com/in/monkonthehill)
+- [Email](mailto:ns708090100@gmail.com)
