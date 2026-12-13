@@ -43,5 +43,5 @@ I maintain a public [C++ DSA repository](https://github.com/monkonthehill/DSA_Cp
 ## Connect
 
 - [GitHub](https://github.com/monkonthehill)
-- [LinkedIn](https://www.linkedin.com/in/monkonthehill)
+- [X](https://x.com/thelearnerloop)
 - [Email](mailto:ns708090100@gmail.com)
